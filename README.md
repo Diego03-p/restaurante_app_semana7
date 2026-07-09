@@ -2,7 +2,7 @@
 
 ## Nombre del estudiante
 
-Diego Pluas
+Diego Benancio Pluas Arriaga
 
 ---
 
